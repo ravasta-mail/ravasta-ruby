@@ -1,0 +1,7 @@
+Gemfile.lock
+*.gem
+.bundle/
+vendor/bundle/
+coverage/
+doc/
+.yardoc/
